@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <link rel="stylesheet" href="style.css">
+    <h1>Let's Solve Your Nonogram Together!</h1>
+ 
+    <div class="container">
+        <label>Width: <input type="number" value="" id="width"></label>
+        <label>Height: <input type="number" value="" id="height"></label>
+        <label>Left Columns: <input type="number" value="" id="leftCol"></label>
+        <label>Above Rows: <input type="number" value="" id="aboveRow" ></label>
+        <button onclick="genGrid()">Generate</button>
+        <button onclick="solve()">solve</button>
+
+    </div>
+
+    <div class="grid-container">
+        <table id="grid">                   
+              
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
