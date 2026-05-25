@@ -15,4 +15,4 @@ This pet-project was built in one of the TUMO workshops and it can solve nonogra
 
 ## Demo
 
-[Live Preview]
+[Live Preview] https://teryan-bor.github.io/Nonogram-Solver/
